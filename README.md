@@ -2,12 +2,18 @@
 
 Backend engineer. I build distributed systems and AI developer tooling.
 
-This is my work account. Day to day I build the **TIP protocol** at [theailaborg](https://github.com/theailaborg): a content-provenance protocol with cryptographic signing, juror-based dispute resolution, and Merkle-anchored canonical state.
+This is my work account. I build the **Trust Identity Protocol (TIP)** ecosystem at [theailaborg](https://github.com/theailaborg), a content-provenance platform with cryptographic signing, juror-based dispute resolution, and Merkle-anchored canonical state.
 
-## Recent shipped work
+## What I work on across TIP
 
-- [tip-protocol PR #69](https://github.com/theailaborg/tip-protocol/pull/69): moved a slow classifier out of the request path into an async worker pipeline with status polling
-- [tip-protocol PR #72](https://github.com/theailaborg/tip-protocol/pull/72): fixed canonical-state resets so Merkle roots stay consistent across nodes
+- [tip-protocol](https://github.com/theailaborg/tip-protocol): the public protocol core (nodes, canonical state, dispute resolution)
+- The TIP SDK, browser extension, AI content classifier, protocol node, verification-provider apps, mobile web app, and WordPress plugin (private org repos)
+- ML and data tooling: PII redaction, LLM inference toolkit, research-paper extraction and metadata pipelines, audio transcription
+
+## Recent shipped work in the public core
+
+- [PR #69](https://github.com/theailaborg/tip-protocol/pull/69): moved a slow classifier out of the request path into an async worker pipeline with status polling
+- [PR #72](https://github.com/theailaborg/tip-protocol/pull/72): fixed canonical-state resets so Merkle roots stay consistent across nodes
 - Boot-time claim recovery for worker queues, failover correctness for permanently degraded sources, and plain-language UX for commit-reveal voting
 
 ## Personal projects
