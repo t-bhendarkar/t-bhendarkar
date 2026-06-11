@@ -19,3 +19,8 @@ This is my work account. I build the **Trust Identity Protocol (TIP)** ecosystem
 ## Personal projects
 
 Personal work lives at [@tushar-a-b](https://github.com/tushar-a-b), including [ship-and-tell](https://github.com/tushar-a-b/ship-and-tell): an MCP server and Claude Code skill that turns your local AI coding sessions into tweets and articles, with no external API calls.
+
+## Reach me
+
+- X: [@tusshhar_r](https://x.com/tusshhar_r)
+- LinkedIn: [tushar-bhendarkar](https://www.linkedin.com/in/tushar-bhendarkar-500630392/)
