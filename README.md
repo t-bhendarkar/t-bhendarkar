@@ -9,4 +9,6 @@ Backend engineer at The AI Lab, building the [Trust Identity Protocol](https://g
 - **Federated DAG consensus hardening**: snapshot resync for long-idle chains, pre-verification at certificate import, persistence backpressure and fail-stop guards for burst load
 - **Full FIPS 203/204/205 stack** (ML-KEM, ML-DSA, SLH-DSA) running in production Node
 
+Across the wider TIP ecosystem (~1,900 commits): content fingerprinting, verification-provider apps, mobile web app, and the browser extension.
+
 Personal projects and open-source work: [@tushar-a-b](https://github.com/tushar-a-b)
